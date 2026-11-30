@@ -4,36 +4,36 @@
                      "ac":  {
                                 "version":  "2026.11.30",
                                 "file":  "WinchesterAC.exe",
-                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/ac-20261130-144644/ac.exe",
-                                "sha256":  "123ee01bb8ad6a263a2464abd7e9cc5ae59c74112000798c2dac7adf90039488",
-                                "size":  385536
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/ac-20261130-182803/ac.exe",
+                                "sha256":  "243e0abfa58d7d6ae2665684bdcec6274f24d960cb8fc9c948fb7f30a30dfb3e",
+                                "size":  361984
                             },
                      "mi":  {
                                 "version":  "2026.11.30",
                                 "file":  "WinchesterMULTI.exe",
-                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/mi-20261130-144647/mi.exe",
-                                "sha256":  "d0ef569c11989d5e5c98bc434c01452865571cdcc7e86078528c987bcb2270a1",
-                                "size":  397824
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/mi-20261130-182807/mi.exe",
+                                "sha256":  "955a69ba1505b827575c9ffa39634c2ba34c9e9f0280eec2d8a8b628799aaa72",
+                                "size":  375296
                             },
                      "dpi":  {
                                  "version":  "2026.11.30",
                                  "file":  "WinchesterDPI.exe",
-                                 "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/dpi-20261130-144650/dpi.exe",
-                                 "sha256":  "278294cbdd0d8108c215733f2ea2b3d5f2e28d1d6ea755124a764eef8ffc13e5",
-                                 "size":  587264
+                                 "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/dpi-20261130-182809/dpi.exe",
+                                 "sha256":  "c85658910e70f24fa79a7e6a0ba4daddb6f9bca6f4c6e3f8ced6079ee355f8df",
+                                 "size":  560640
                              },
                      "fb":  {
                                 "version":  "2026.11.30",
                                 "file":  "WinchesterFPS.exe",
-                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/fb-20261130-144653/fb.exe",
-                                "sha256":  "53db817f1f75c116dc1f9509728649adfd8ee682d1f08fc5f27760180274154c",
-                                "size":  403456
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/fb-20261130-182812/fb.exe",
+                                "sha256":  "726803c7c0a61badab4b21e5cd4a5e25f1e721e8bc9f8c4dfd01369ca1780168",
+                                "size":  421376
                             }
                  },
     "launcher":  {
-                     "build":  9,
-                     "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/launcher-20261130-145816/launcher.exe",
-                     "sha256":  "c7fcae10178e3b34760d46a2ab35d2c301117a3870bb963d4da23e66f45764f0",
-                     "size":  562176
+                     "build":  10,
+                     "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/launcher-20261130-182815/launcher.exe",
+                     "sha256":  "5c124b8663af83782a2101cb88bac74b5594cddf60d861448df54754462dec9c",
+                     "size":  543232
                  }
 }
