@@ -31,9 +31,9 @@
                             }
                  },
     "launcher":  {
-                     "build":  4,
-                     "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/launcher-20261130-141505/launcher.exe",
-                     "sha256":  "2e26b126c975534bcc6fb52b8136d3eb42edfd838b703407ab47077e72d0b3b4",
-                     "size":  391168
+                     "build":  5,
+                     "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/launcher-20261130-142026/launcher.exe",
+                     "sha256":  "6e3105b9bd6254899a5c329ef245c47abbe383343cae5375ead9113cc9647dbf",
+                     "size":  399872
                  }
 }
