@@ -1,0 +1,39 @@
+{
+    "v":  1,
+    "products":  {
+                     "ac":  {
+                                "version":  "2026.11.30",
+                                "file":  "WinchesterDEV AC.exe",
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/ac-20261130-140009/ac.exe",
+                                "sha256":  "6682c0df5730bd9f1c4adbb09250433f7e22775934806cff8e4e2748bc35ee10",
+                                "size":  304640
+                            },
+                     "mi":  {
+                                "version":  "2026.11.30",
+                                "file":  "WinchesterDEV - Multi Instance.exe",
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/mi-20261130-140012/mi.exe",
+                                "sha256":  "982eb972dad6a9dc153190017edd23a0dab4fa816482562a3e0351818cc292a5",
+                                "size":  315392
+                            },
+                     "dpi":  {
+                                 "version":  "2026.11.30",
+                                 "file":  "WinchesterDEV - DPI.exe",
+                                 "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/dpi-20261130-140015/dpi.exe",
+                                 "sha256":  "2a2c9b881e5636749d40c2e43e190740975e0b030752154c6c1e9f0ea3073e18",
+                                 "size":  509952
+                             },
+                     "fb":  {
+                                "version":  "2026.11.30",
+                                "file":  "WinchesterDEV - FPS Boost.exe",
+                                "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/fb-20261130-140018/fb.exe",
+                                "sha256":  "37a51552772974a1ead988fc74a8f3bd54522927bac3d83ea304fa05f3021dcd",
+                                "size":  286720
+                            }
+                 },
+    "launcher":  {
+                     "build":  1,
+                     "url":  "https://github.com/w1nchesterdev/winchester-lisans/releases/download/launcher-20261130-140020/launcher.exe",
+                     "sha256":  "d54b17b58eca5d68915aa51dd12aefe6733a38c68174944b177297c857b31c81",
+                     "size":  291328
+                 }
+}
